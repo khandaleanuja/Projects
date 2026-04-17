@@ -1,0 +1,142 @@
+ /* ===============================
+   PAGE BASE
+================================ */
+.admin-course-page {
+  background-color: #062b3c;
+  min-height: 100vh;
+  color: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===============================
+   HERO / HEADER
+================================ */
+.admin-hero {
+  background: linear-gradient(180deg, #031b29, #062b3c);
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.admin-hero h1 {
+  color: #f5a623;
+  font-weight: 700;
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.admin-hero p {
+  color: #dcdcdc;
+  font-size: 1.1rem;
+}
+
+/* ===============================
+   CARD COMMON
+================================ */
+.admin-card {
+  background-color: #ffffff;
+  color: #333333;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+  margin-bottom: 20px;
+}
+
+.admin-card h5 {
+  color: rgb(4, 64, 96);
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* ===============================
+   TABLE STYLING
+================================ */
+.admin-table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.admin-table thead {
+  background-color: rgb(4, 64, 96);
+  color: #ffffff;
+}
+
+.admin-table th {
+  font-weight: 600;
+  border: none;
+  vertical-align: middle;
+}
+
+.admin-table td {
+  vertical-align: middle;
+  border-color: #e6e6e6;
+}
+
+.admin-table tr {
+  transition: background-color 0.3s ease;
+}
+
+.admin-table tr:hover {
+  background-color: #f1f7ff;
+}
+
+.admin-table small {
+  color: #666;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+.admin-card .btn-primary {
+  background-color: rgb(1, 20, 31);
+  color: #f5a623;
+  border: none;
+}
+
+.admin-card .btn-primary:hover {
+  background-color: rgb(4, 64, 96);
+  color: #fff;
+}
+
+.admin-card .btn-danger {
+  background-color: #dc3545;
+  border: none;
+}
+
+.admin-card .btn-danger:hover {
+  background-color: #b52a37;
+}
+
+.admin-card .btn-info {
+  background-color: rgb(1, 20, 31);
+  color: #f5a623;
+  border: none;
+  font-weight: 600;
+}
+
+.admin-card .btn-info:hover {
+  background-color: rgb(4, 64, 96);
+  color: #fff;
+}
+
+/* ===============================
+   FORM CONTROLS
+================================ */
+.admin-card .form-control {
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  font-size: 0.95rem;
+}
+
+.admin-card .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.25);
+}
+
+.admin-card textarea {
+  resize: none;
+}
+
+/* ===============================
+   RESPONSIVE
+=========================
+

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <span class="back-arrow" onclick="goBack()">&#8592;</span>
+            <span id="theme-toggle" title="Toggle Theme">🌙</span>
+            <span class="logo">Anuja Khandale</span>
+
+        </div>
+
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="hero reveal" id="home">
+        <div class="hero-content">
+                <h1>
+                    <span id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </h1>
+                <h3>CSE (AI & ML) Student | Aspiring Software Developer</h3>
+                <p>I am an AI & ML student who enjoys building smart applications and solving problems through coding. 
+                I am always learning and improving my skills to create better technology solutions.</p>
+            
+            <div class="buttons">
+                <a href="ANUJA_KHANDALE-Resume.pdf" class="btn" download="Anuja_Khandale_Resume.pdf" >Download Resume</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-img">
+            <img src="profile.jpeg" alt="Anuja Photo">
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="reveal">
+        <div class="about-container">
+            <h2>About Me</h2>
+            <p>
+                I am a Computer Science (AI & ML) student with a strong interest in building intelligent and user-focused applications. 
+                My key areas of interest include Artificial Intelligence, Machine Learning, Web Development, and Cloud technologies. 
+                I enjoy solving real-world problems through clean, efficient, and scalable code. 
+                I continuously work on improving my technical and analytical skills through projects and hands-on learning. 
+                My goal is to become a skilled software developer who creates impactful and innovative solutions. 
+                What makes me different is my strong problem-solving mindset, consistency in learning, and dedication to growth.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="reveal">
+        <div class="skills-container">
+            <h2>Skills</h2>
+
+            <div class="skill-category">
+                <h3>Programming Languages</h3>
+                <p>Java, Python, JavaScript, C, SQL</p>
+            </div>
+
+            <div class="skill-category">
+                <h3>Web Development</h3>
+                <p>HTML5, CSS, JavaScript, Responsive Design</p>
+            </div>
+
+            <div class="skill-category">
+                <h3>Database & Cloud</h3>
+                <p>MySQL, AWS (EC2, S3 - Basics)</p>
+            </div>
+
+            <div class="skill-category">
+                <h3>Tools & Technologies</h3>
+                <p>GitHub, VS Code, Postman</p>
+            </div>
+
+            <div class="skill-category">
+                <h3>Soft Skills</h3>
+                <p>Problem Solving, Teamwork, Consistency in Learning</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section -->
+     <section id="projects" class="reveal">
+        <div class="projects-container">
+            <h2>Projects</h2>
+
+            <div class="project-card">
+                <h3>Sunbeam Student Course Portal</h3>
+                <p>
+                    Developed a web-based portal that allows students to view course details and manage academic information efficiently.
+                    Implemented an interactive interface with database integration for storing and retrieving course data.
+                </p>
+                <p><strong>Technologies:</strong> Python(Flask), JavaScript, Database, HTML</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    Designed and developed a responsive personal portfolio website to showcase my skills, projects, and resume.
+                    Implemented smooth navigation and interactive UI features using HTML, CSS, and JavaScript.
+                </p>
+                <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Spam Email Detection System</h3>
+                <p>
+                    Built a machine learning model to classify emails as spam or non-spam using natural language processing techniques.
+                    Developed an interactive web interface using Streamlit to allow users to test email messages in real time.
+                </p>
+                <p><strong>Technologies:</strong> Python, Machine Learning, Streamlit</p>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-container">
+
+            <!-- Left Side -->
+            <div class="contact-info">
+
+                <p><span>Email:</span> khandaleanuja3@gmail.com</p>
+                <p><span>Phone:</span> 8857053103</p>
+                <p><span>Location:</span> Ichalkaranji, Maharashtra</p>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/anuja-khandale-05b362378/" target="_blank">
+                        LinkedIn Profile
+                    </a>
+
+                    <a href="https://github.com/khandaleanuja" target="_blank">
+                        GitHub Profile
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Right Side Form -->
+            <div class="contact-form">
+
+                <form id="contact-form">
+
+                    <input type="text" name="name" placeholder="Your Name" required>
+
+                    <input type="email" name="email" placeholder="Your Email" required>
+
+                    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+
+                    <button type="submit">Submit</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="portfolio.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+ .navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  padding: 18px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(4, 64, 96);
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav-links #link {
+  margin: 0 15px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.nav-links #link:hover {
+  color: #f5a425;
+}
+
+.login-btn {
+  padding: 8px 18px;
+  background-color: #f44336;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.login-btn:hover {
+  background-color: #d32f2f;
+}
+
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  color: white;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #222;
+  min-width: 180px;
+  border-radius: 5px;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 10px;
+  display: block;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background-color: #333;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile-trigger {
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+}
+
+.profile-popup {
+  position: absolute;
+  right: 60px;
+  top: 65px;
+  width: 220px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.profile-pic {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.profile-popup h4 {
+  margin: 5px 0;
+}
+
+.profile-popup p {
+  font-size: 14px;
+  color: #555;
+}
+
+.change-password-btn {
+  margin-top: 10px;
+  padding: 8px;
+  width: 100%;
+  background-color: #083d5b;
+  color: white;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.change-password-btn:hover {
+  background-color: #055070;
+}
+
+.logout-btn {
+  background-color: #f44336;
+}
+
+.logout-btn:hover {
+  background-color: #d32f2f;
+}
+
+
+.user-email {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  margin-right: 10px;
+  white-space: nowrap;
+}
+
+
+.profile-pic-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.profile-pic {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.change-photo-text {
+  font-size: 12px;
+  color: blue;
+  cursor: pointer;
+} 
+
+
